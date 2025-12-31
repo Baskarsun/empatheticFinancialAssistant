@@ -1,0 +1,20 @@
+[
+  {
+    "user_name": "steeve",
+    "password": "steeve123",
+    "user_id": "user_01",
+    "session_id": ""
+  },
+  {
+    "user_name": "bob",
+    "password": "bob456",
+    "user_id": "user_02",
+    "session_id": ""
+  },
+  {
+    "user_name": "john",
+    "password": "john789",
+    "user_id": "user_03",
+    "session_id": ""
+  }
+]

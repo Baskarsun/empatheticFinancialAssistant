@@ -1,0 +1,6 @@
+# core_tools:
+#   url: http://localhost:8011/sse
+#   transport: sse
+empathy:
+  url: http://localhost:8010/sse
+  transport: sse

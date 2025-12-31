@@ -1,0 +1,3 @@
+alias: sqlite
+type: sqlite
+database: C:\Workspace\Business Genius Partner\Storage\database.db

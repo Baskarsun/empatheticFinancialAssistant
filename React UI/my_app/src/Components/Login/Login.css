@@ -1,0 +1,127 @@
+.login-background {
+  background-color: #021036;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  font-family: sans-serif;
+}
+
+.header-section {
+  display: flex;
+  align-items: center;
+  margin-top: 90px;
+  color: white;
+  gap: 12px;
+  flex-direction: row;
+  justify-content: center;
+}
+
+  
+
+.header-section h1 {
+  font-size: 20px;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.header-section p {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.title-icon {
+  font-size: 24px;
+  margin-right: 10px;
+}
+
+.tcs-logo {
+  height: 40px;
+}
+
+.login-container {
+  padding-top: 20px;
+  background: #F0F0F0;
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-bottom: 30px;
+  border-radius: 14px;
+  width: 300px;
+  height: 45%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+
+}
+
+.login-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.login-container label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  color: #444;
+}
+
+.login-container input {
+  width: 92.1%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.login-container button {
+  width: 100%;
+  background-color: #2F8BD1;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 30px;
+}
+
+.login-container button:hover {
+  background-color: #1890ff;
+}
+
+.error-message {
+  color: #c82333;
+  font-size: 13px;
+  margin: -5px 0 10px 0;
+}
+
+.footer-text {
+  position: absolute;
+  bottom: 5px;
+  color: white;
+  font-size: 13px;
+  font-family: calibri;
+}
+
+
+.absolute {
+  position: absolute;
+}
+
+.top-4 {
+  top: 1rem;
+}
+
+.right-4 {
+  right: 1rem;
+}
+
+.w-\[90px\] {
+  width: 90px;
+}

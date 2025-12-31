@@ -1,0 +1,7 @@
+alias: oracle
+type: oracle
+host: ${ORACLE_HOST}
+port: ${ORACLE_PORT}
+user: ${ORACLE_USER}
+password: ${ORACLE_PASSWORD}
+service_name: ${ORACLE_SERVICE_NAME}
